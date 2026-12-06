@@ -62,6 +62,7 @@ Os canais retornam sucesso de forma simulada. Não há envio real de e-mail, SMS
 ## Autor
 
 Thiago de Sousa Silva
+
 Matrícula: 2024020168
 
 ## Licença
